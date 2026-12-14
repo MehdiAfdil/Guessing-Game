@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple Bash guessing game created as part of a Unix course project.">
+  <title>Guessing Game | Bash Project</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --panel: rgba(20, 29, 52, .82);
+      --text: #eef2ff;
+      --muted: #aab5ce;
+      --accent: #8b9cff;
+      --accent2: #61e6c2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 15%, rgba(90,112,255,.22), transparent 32rem),
+        radial-gradient(circle at 85% 80%, rgba(65,220,190,.13), transparent 28rem),
+        var(--bg);
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+    }
+    main {
+      width: min(760px, 100%);
+      padding: clamp(26px, 6vw, 54px);
+      background: var(--panel);
+      border: 1px solid rgba(180,195,255,.18);
+      border-radius: 24px;
+      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+    }
+    .tag {
+      display: inline-block;
+      padding: 7px 12px;
+      border: 1px solid rgba(139,156,255,.4);
+      border-radius: 999px;
+      color: #cbd3ff;
+      font-size: .82rem;
+      letter-spacing: .04em;
+    }
+    h1 {
+      margin: 22px 0 12px;
+      font-size: clamp(2.5rem, 8vw, 4.5rem);
+      line-height: 1;
+      letter-spacing: -.055em;
+    }
+    h1 span { color: var(--accent); }
+    p { color: var(--muted); line-height: 1.75; }
+    .intro { max-width: 58ch; font-size: 1.08rem; }
+    .divider { height: 1px; background: rgba(180,195,255,.16); margin: 30px 0; }
+    h2 { font-size: 1.05rem; margin: 0 0 12px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    .feature {
+      padding: 17px;
+      border-radius: 15px;
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(180,195,255,.12);
+    }
+    .feature strong { display: block; margin-bottom: 6px; color: var(--text); }
+    .feature p { margin: 0; font-size: .92rem; }
+    code {
+      display: block;
+      padding: 15px 17px;
+      margin-top: 12px;
+      border-radius: 12px;
+      color: var(--accent2);
+      background: #080d19;
+      border: 1px solid rgba(97,230,194,.2);
+      overflow-x: auto;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #10152b;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform .2s ease, filter .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); filter: brightness(1.1); }
+    footer { margin-top: 34px; color: #8290ad; font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">UNIX COURSE PROJECT · BASH</span>
+    <h1>Guessing <span>Game.</span></h1>
+    <p class="intro">
+      A small interactive guessing game written in Bash. The script counts the
+      regular files in its current directory, then asks the player to guess
+      that number.
+    </p>
+
+    <div class="divider"></div>
+
+    <h2>How it works</h2>
+    <div class="features">
+      <section class="feature">
+        <strong>01 · Count</strong>
+        <p>The script counts files in the current directory.</p>
+      </section>
+      <section class="feature">
+        <strong>02 · Guess</strong>
+        <p>The player enters a number as their guess.</p>
+      </section>
+      <section class="feature">
+        <strong>03 · Get feedback</strong>
+        <p>The game says whether the guess is too high or too low, and repeats until it is correct.</p>
+      </section>
+    </div>
+
+    <div class="divider"></div>
+
+    <h2>Run the project</h2>
+    <p>Clone the repository, open a terminal in the project directory, and run:</p>
+    <code>bash guessinggame.sh</code>
+
+    <a class="button" href="https://github.com/MehdiAfdil/Guessing-Game" target="_blank" rel="noopener noreferrer">
+      View source code on GitHub ↗
+    </a>
+
+    <footer>Created by Mehdi Afdil · Bash / Unix</footer>
+  </main>
+</body>
+</html>
